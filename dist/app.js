@@ -33,7 +33,7 @@ form.addEventListener('submit', (event) => {
   event.preventDefault();
   const active = steps[current];
   if (![...active.querySelectorAll('input')].every((field) => field.reportValidity())) return;
-  document.querySelector('#successName').textContent = document.querySelector('#name').value || 'гость';
+  document.querySelector('#successName').textContent = document.querySelector('#name').value || 'zákazník';
   steps.forEach((step) => step.style.display = 'none');
   document.querySelector('.success-state').classList.add('visible');
   progress.forEach((step) => step.classList.add('active'));
