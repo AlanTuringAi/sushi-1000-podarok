@@ -18,6 +18,7 @@ document.querySelectorAll('[data-next]').forEach((button) => {
     if (current === 1) {
       document.querySelector('#summaryName').textContent = document.querySelector('#name').value;
       document.querySelector('#summaryAddress').textContent = `${document.querySelector('#city').value}, ${document.querySelector('#street').value} ${document.querySelector('#house').value}`;
+      document.querySelector('#summaryComment').textContent = document.querySelector('#comment').value || '—';
     }
     showStep(Math.min(current + 1, steps.length - 1));
   });
